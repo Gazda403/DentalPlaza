@@ -1,6 +1,20 @@
 import React from 'react';
 import Link from 'next/link';
-import { Phone, MapPin, Clock, Instagram, Facebook, Mail } from 'lucide-react';
+import { Phone, MapPin, Clock, Mail } from 'lucide-react';
+
+// Inline SVGs for social icons removed from lucide-react v1.x
+const InstagramIcon = () => (
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+    </svg>
+);
+const FacebookIcon = () => (
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+    </svg>
+);
 
 export default function Footer() {
     return (
@@ -15,13 +29,13 @@ export default function Footer() {
                                 Centar za savremenu i estetsku stomatologiju. Vaš osmeh je naše remek-delo.
                             </p>
                             <div className="flex space-x-4">
-                                <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white/60 hover:bg-[#c9a84c] hover:text-[#050505] transition-colors duration-300">
-                                    <Instagram size={18} />
+                                <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white/60 hover:bg-[#c9a84c] hover:text-[#0d1a3a] transition-colors duration-300">
+                                    <InstagramIcon />
                                 </a>
-                                <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white/60 hover:bg-[#c9a84c] hover:text-[#050505] transition-colors duration-300">
-                                    <Facebook size={18} />
+                                <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white/60 hover:bg-[#c9a84c] hover:text-[#0d1a3a] transition-colors duration-300">
+                                    <FacebookIcon />
                                 </a>
-                                <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white/60 hover:bg-[#c9a84c] hover:text-[#050505] transition-colors duration-300">
+                                <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white/60 hover:bg-[#c9a84c] hover:text-[#0d1a3a] transition-colors duration-300">
                                     <Mail size={18} />
                                 </a>
                             </div>
